@@ -52,3 +52,68 @@ h2 {
     border-radius: 10px;
     margin : 5px;
 }
+.setofimages {
+    display: flex;
+    list-style-type: none;
+    gap : 20px;
+    justify-content: center;
+
+}
+.random .p{
+
+    text-align: center;
+    font-size: 40px;
+    font-weight: 900;
+}
+.setofimages img{
+    border-radius: 10px;
+}
+.setofimages p{
+    display: flex;
+    width : 200px;
+    text-align: center;
+}
+.Third .phrase {
+   width : 400px;
+   margin-bottom : 0;
+   color : #1F2937;
+   font-style: italic;
+   font-size: 20px;
+
+}
+.Third {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color:#E5E7EB;
+    padding : 30px;
+}
+.Third .who{
+    align-self: flex-end;
+    margin-right: 400px;
+    font-weight: 900;
+}
+.fourth {
+    display :flex;
+    justify-content: space-around;
+    background-color: #3882F6;
+    border-radius: 10px;
+   
+}
+.fourth .child1{
+    font-size: 20px;
+    font-weight: 900;
+}
+.fourth .child2{
+    align-self: center;
+    display: inline-block;
+    border :2px solid white;
+    padding : 10px;
+    border-radius: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+
+}
+.con{
+    padding : 50px;
+}
