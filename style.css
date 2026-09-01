@@ -98,6 +98,7 @@ h2 {
     justify-content: space-around;
     background-color: #3882F6;
     border-radius: 10px;
+    width : 900px;
    
 }
 .fourth .child1{
@@ -116,4 +117,12 @@ h2 {
 }
 .con{
     padding : 50px;
+    display: flex;
+    justify-content: center;
+}
+footer {
+    text-align: center;
+    background-color:#1F2937 ;
+    color : white;
+    padding : 20px;
 }
